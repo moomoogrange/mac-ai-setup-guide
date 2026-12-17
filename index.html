@@ -180,6 +180,22 @@ html:not(.js) .stage [data-mid]{display:none}
 .gear td{padding:12px 14px;border-bottom:2px solid var(--line);vertical-align:top}
 .gear td:first-child{font-weight:800;width:42%}
 .gear td small{display:block;font-size:18px;color:var(--sub)}
+.cost{width:100%;border-collapse:collapse;margin-top:12px;font-size:18px;background:var(--paper);border-radius:16px;overflow:hidden}
+.cost td{padding:11px 12px;border-bottom:2px solid var(--line);vertical-align:top}
+.cost td:last-child{text-align:right;font-weight:800;white-space:nowrap}
+.cost td small{display:block;font-size:18px;color:var(--sub);font-weight:600}
+.cost tr.sum td{background:#E3F0EE;font-weight:800;border-bottom:0}
+.cost tr.sum td:last-child{color:var(--teal)}
+.tagk{display:inline-block;font-size:18px;font-weight:800;border-radius:999px;padding:0 8px;margin-left:4px}
+.tagk.ok{background:#E3F0EE;color:var(--teal)}.tagk.est{background:#FBE3D9;color:var(--brick)}
+.total{margin-top:22px;background:var(--ink);color:#fff;border-radius:22px;padding:22px 20px;text-align:center}
+.total b{display:block;font-size:30px;margin-top:4px}
+.total span{display:block;font-size:18px;opacity:.85}
+.plans{display:grid;gap:12px;margin-top:14px}
+.plans div{background:var(--paper);border:2px solid var(--line);border-radius:18px;padding:16px 18px}
+.plans div.rec{border-color:var(--teal)}
+.plans b{display:block;font-size:20px}.plans em{font-style:normal;font-weight:800;color:var(--teal);font-size:22px;display:block;margin:2px 0}
+.plans span{display:block;color:var(--sub);font-size:18px}
 .closing{margin-top:30px;background:var(--ink);color:#fff;border-radius:22px;padding:24px 22px;font-size:22px;font-weight:700;text-align:center}
 .closing span{display:block}
 
@@ -1047,9 +1063,52 @@ if(!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches))
 
 <hr class="rule">
 
+<!-- 비용 -->
+<section id="cost">
+  <span class="sec-num">9</span>
+  <h2>모두 얼마나 드나요</h2>
+  <p class="lead">한 번 사는 것과<br>매달 내는 것을 나눠서 적었어요.</p>
+  <p style="font-size:18px;color:var(--sub)"><span class="tagk ok">확인</span> 판매 가격을 찾은 것 <span class="tagk est">추정</span> 국내 가격을 못 찾아 해외 가격을 1달러 1,450원으로 바꿔 어림한 것. 국내 판매가는 이보다 높을 수 있어요.</p>
+
+  <h3 style="margin-top:26px">한 번 사는 것</h3>
+  <table class="cost">
+    <tr><td>맥 미니 M6, 32GB, 1TB<span class="tagk ok">확인</span><small>집 컴퓨터. 애플 8월 가격</small></td><td>303만 원</td></tr>
+    <tr><td>Sennheiser MKH 416 두 개<span class="tagk est">추정</span><small>해외 약 1,049달러씩</small></td><td>약 320만 원</td></tr>
+    <tr><td>Zoom F6 녹음기<span class="tagk est">추정</span><small>해외 약 600달러</small></td><td>약 100만 원</td></tr>
+    <tr><td>마이크 거치대와 마운트 두 세트<span class="tagk est">추정</span></td><td>약 30만 원</td></tr>
+    <tr><td>마이크 선 세 개<span class="tagk est">추정</span></td><td>약 9만 원</td></tr>
+    <tr><td>Sony MDR-7506 헤드폰<span class="tagk ok">확인</span><small>국내 판매가</small></td><td>약 13만 원</td></tr>
+    <tr><td>RODE Lavalier II 두 개<span class="tagk est">추정</span><small>DJI에 꽂는 작은 마이크. 일본 19,800엔씩</small></td><td>약 36만 원</td></tr>
+    <tr><td>흡음 담요, 러그<span class="tagk est">추정</span></td><td>약 15만 원</td></tr>
+    <tr><td>원본 보관용 외장 SSD 2TB<span class="tagk est">추정</span></td><td>약 20만 원</td></tr>
+    <tr class="sum"><td>한 번 사는 것 합계</td><td>약 846만 원</td></tr>
+  </table>
+  <p style="font-size:18px;color:var(--sub);margin-top:8px">맥북에어, 아이폰 두 대, DJI Mic 2는 가지고 계신 것이라 넣지 않았어요.</p>
+
+  <h3 style="margin-top:26px">매달 내는 것</h3>
+  <table class="cost">
+    <tr><td>Claude Max<span class="tagk ok">확인</span><small>AI 에이전트. 월 100달러</small></td><td>약 14.5만 원</td></tr>
+    <tr><td>Epidemic Sound Creator<span class="tagk ok">확인</span><small>배경음악. 1년 결제 시 월 9.99달러</small></td><td>약 1.5만 원</td></tr>
+    <tr><td>ElevenLabs Creator<span class="tagk ok">확인</span><small>목소리 다듬기. 월 22달러</small></td><td>약 3.2만 원</td></tr>
+    <tr class="sum"><td>매달 합계</td><td>약 19만 원</td></tr>
+  </table>
+  <p style="font-size:18px;color:var(--sub);margin-top:8px">멀리 있는 게스트를 원격으로 녹음하는 서비스는 필요해질 때 더해요.</p>
+
+  <div class="total"><span>처음 한 번</span><b>약 846만 원</b><span style="margin-top:10px">그 뒤 매달</span><b>약 19만 원</b><span>1년이면 약 230만 원</span></div>
+
+  <h3 style="margin-top:30px">나눠서 시작해도 돼요</h3>
+  <div class="plans">
+    <div class="rec"><b>1단계 먼저</b><em>약 387만 원</em><span>집 컴퓨터, 작은 마이크 두 개, 헤드폰, 외장 SSD, 흡음 담요. 지금 가진 DJI로 인터뷰 소리를 먼저 좋게 만들어요.</span></div>
+    <div><b>2단계 나중에</b><em>약 459만 원 더</em><span>MKH 416 두 개, 녹음기, 거치대, 선. 집 촬영 자리를 스튜디오로 만들 때 더해요.</span></div>
+  </div>
+  <p class="small-warn">가격은 주문하기 전에 국내 판매처에서 다시 확인해요.</p>
+</section>
+
+<hr class="rule">
+
 <!-- ⑤ 다음 -->
 <section id="next">
-  <span class="sec-num">9</span>
+  <span class="sec-num">10</span>
   <h2>다음에 할 일</h2>
   <svg class="cal" viewBox="0 0 180 196" aria-hidden="true">
     <rect x="6" y="18" width="168" height="136" rx="14" fill="#fff" stroke="#2B3A67" stroke-width="3"/>
