@@ -5,11 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
 <meta name="color-scheme" content="light">
-<title>찍기만 하세요. 나머지는 AI 에이전트가 해요</title>
-<meta name="description" content="노트북, 집 컴퓨터, 휴대폰이 어떻게 나눠 일하는지 그림으로 보여 드려요.">
+<title>해나 님의 AI 에이전트 컴퓨터</title>
+<meta name="description" content="말로 시키면 AI 에이전트가 해요. 어떤 일을 어떻게 하는지 그림으로 보여 드려요.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="찍기만 하세요. 나머지는 AI 에이전트가 해요">
-<meta property="og:description" content="노트북, 집 컴퓨터, 휴대폰이 어떻게 나눠 일하는지 그림으로 보여 드려요.">
+<meta property="og:title" content="해나 님의 AI 에이전트 컴퓨터">
+<meta property="og:description" content="말로 시키면 AI 에이전트가 해요. 어떤 일을 어떻게 하는지 그림으로 보여 드려요.">
 <meta property="og:url" content="https://moomoogrange.github.io/mac-ai-setup-guide/">
 <meta property="og:image" content="https://moomoogrange.github.io/mac-ai-setup-guide/images/og.png">
 <meta property="og:image:width" content="1200">
@@ -154,6 +154,81 @@ details.setup[open] summary::before{content:"−"}
 .mac-cards{display:grid;gap:8px}
 .mac-card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 12px}
 .mac-card b{display:block}
+/* ① 일의 갈래 */
+.jobs{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+details.job{background:var(--paper);border:2px solid var(--line);border-radius:20px}
+details.job[open]{grid-column:1/-1;border-color:var(--teal)}
+details.job summary{list-style:none;cursor:pointer;padding:16px 14px 14px;display:flex;flex-direction:column;gap:6px;-webkit-tap-highlight-color:transparent}
+details.job summary::-webkit-details-marker{display:none}
+.job .ji{width:52px;height:52px}
+.job .jn{font-size:22px;font-weight:800;line-height:1.3}
+.job .jq{font-size:18px;font-weight:600;color:var(--sub);line-height:1.5;flex:1}
+.more{font-size:18px;font-weight:800;color:var(--teal);margin-top:4px}
+.more::after{content:" 자세히 보기 ▾"}
+details[open] > summary .more::after{content:" 접기 ▴"}
+.job-body{padding:0 16px 18px;font-size:20px}
+.job-body .fig{margin-top:12px}
+.ask{display:block;margin-top:8px;font-weight:800;color:var(--brick)}
+.tag{display:inline-block;background:#E6F2F0;color:var(--teal);font-size:18px;font-weight:800;border-radius:999px;padding:3px 14px;margin:6px 0 4px}
+.go{display:inline-block;margin-top:10px;font-weight:800;color:var(--teal);font-size:20px}
+
+/* 프로그램 */
+.tabs{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:18px 0 16px}
+.tab{min-height:74px;border-radius:18px;border:2px solid var(--line);background:var(--paper);color:var(--ink);font:inherit;font-size:19px;font-weight:800;line-height:1.35;padding:10px;cursor:pointer}
+.tab[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
+.apps{display:grid;gap:12px}
+details.app{background:var(--paper);border:2px solid var(--line);border-radius:18px}
+details.app[open]{border-color:var(--teal)}
+details.app summary{list-style:none;cursor:pointer;padding:14px 16px;display:grid;grid-template-columns:56px 1fr;gap:4px 14px;align-items:start}
+details.app summary::-webkit-details-marker{display:none}
+.ico{grid-row:1/span 5;width:56px;height:56px;border-radius:14px;border:3px solid var(--navy);display:flex;align-items:center;justify-content:center;font-size:24px;font-weight:800;color:var(--navy);background:#fff}
+.ico.c-teal{border-color:var(--teal);color:var(--teal)}.ico.c-brick{border-color:var(--brick);color:var(--brick)}.ico.c-gold{border-color:#B9832A;color:#B9832A}
+.app .an{font-size:21px;font-weight:800;line-height:1.35}
+.app .ad{font-size:19px;font-weight:600}
+.app .aw{font-size:18px;color:var(--sub)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
+.chip{font-size:18px;font-weight:700;border-radius:999px;padding:1px 12px;border:2px dashed #D6CBB6;color:#A79D8C}
+.chip.on.lap{border:2px solid var(--teal);color:#fff;background:var(--teal)}
+.chip.on.home{border:2px solid var(--navy);color:#fff;background:var(--navy)}
+.chip.on.ph{border:2px solid var(--brick);color:#fff;background:var(--brick)}
+.app-body{padding:0 16px 16px 86px;font-size:19px}
+.app-body ul{margin:6px 0 0;padding-left:1.1em}
+.app.small .an{font-size:20px}
+.rare{display:inline-block;font-size:18px;font-weight:700;color:var(--sub);background:var(--soft);border-radius:8px;padding:0 8px;margin-top:2px}
+.group-h{font-size:21px;margin:24px 0 10px;color:var(--sub)}
+
+/* 책 */
+.legend{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0 6px}
+.legend span{font-size:18px;font-weight:800;border-radius:999px;padding:3px 14px}
+.lg-h{background:#FCE77A}.lg-a{background:#fff;border:2px solid var(--navy)}
+.bk-progress{position:-webkit-sticky;position:sticky;top:12px;z-index:5;width:max-content;margin:12px 0 0 auto;background:var(--ink);color:#fff;border-radius:999px;padding:4px 18px;font-size:18px;font-weight:800}
+.road{list-style:none;margin:8px 0 0;padding:0 0 0 22px;border-left:4px dotted #CDBFA6;margin-left:12px;display:grid;gap:26px}
+.stn{position:relative;background:var(--paper);border:2px solid var(--line);border-radius:20px;padding:16px;transition:opacity .6s}
+.stn::before{content:"";position:absolute;left:-36px;top:26px;width:20px;height:20px;border-radius:50%;background:var(--bg);border:4px solid var(--teal)}
+.motion .stn{opacity:.35}
+.motion .stn.on{opacity:1}
+.stn.on::before{background:var(--teal)}
+.stn h3{display:flex;align-items:center;gap:10px;font-size:23px}
+.stn .no{flex:none;width:36px;height:36px;border-radius:50%;background:var(--teal);color:#fff;font-size:19px;display:flex;align-items:center;justify-content:center}
+.stn svg.art{width:100%;max-width:300px;height:auto;margin:10px auto 12px}
+.role{margin:8px 0 0;padding:10px 14px;border-radius:14px;font-size:19px;line-height:1.55}
+.role b{display:block;font-size:18px}
+.r-h{background:#FDF1B8}
+.r-a{background:#fff;border:2px solid #CBD2E4}
+.r-h.none{opacity:.45}
+.stn.on .p1{animation:pop .6s cubic-bezier(.3,1.5,.6,1) .2s both;transform-box:fill-box;transform-origin:center}
+.stn.on .p2{animation:pop .6s cubic-bezier(.3,1.5,.6,1) .9s both;transform-box:fill-box;transform-origin:center}
+.stn.on .p3{animation:pop .6s cubic-bezier(.3,1.5,.6,1) 1.8s both;transform-box:fill-box;transform-origin:center}
+.stn.on .f1{animation:fly 1.2s ease-in-out .2s both}
+.stn.on .f2{animation:fly 1.2s ease-in-out 1.2s both}
+.stn.on .draw{stroke-dasharray:320;animation:draw 1.6s ease-out .3s both}
+@keyframes draw{from{stroke-dashoffset:320}to{stroke-dashoffset:0}}
+.routes{display:grid;gap:10px;margin-top:12px}
+.route{border-radius:14px;padding:12px 14px;border:2px solid var(--line);background:#FBF7EF}
+.route b{display:block;font-size:20px}
+.route span{font-size:19px}
+.routes-note{margin-top:10px;font-size:19px;font-weight:700}
+
 footer{padding:40px 0 60px;text-align:center;color:var(--sub);font-size:18px}
 
 @media (min-width:760px){
@@ -165,6 +240,9 @@ footer{padding:40px 0 60px;text-align:center;color:var(--sub);font-size:18px}
   .device{grid-template-columns:1fr;text-align:center;justify-items:center}
   .mac-cards{grid-template-columns:1fr 1fr}
   .fig .stage,.hero-art svg{max-width:440px;margin:0 auto}
+  .jobs{grid-template-columns:repeat(3,1fr)}
+  .apps.big{grid-template-columns:1fr 1fr}
+  .apps.sm{grid-template-columns:1fr 1fr}
 }
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition:none!important}
@@ -194,16 +272,19 @@ if(!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches))
 
 <!-- 머리 -->
 <header class="hero" id="top">
-  <p class="kicker">교육나침반 AI 에이전트 안내</p>
-  <h1><span>찍기만 하세요.</span><span class="accent">나머지는<br>AI 에이전트가 해요.</span></h1>
+  <p class="kicker">해나 님의 AI 에이전트 컴퓨터</p>
+  <h1><span>말로 시키면</span><span class="accent">AI 에이전트가 해요.</span></h1>
+  <p class="lead" style="margin-top:14px">유튜브, 수업 자료, 책, 메일까지.</p>
 
   <div class="hero-art" aria-hidden="true">
     <svg viewBox="0 0 340 150" width="100%">
-      <use href="#sy-phone" x="22" y="18" width="64" height="112"/>
-      <path d="M100 75 H134" stroke="#CDBFA6" stroke-width="4" stroke-linecap="round" stroke-dasharray="2 9"/>
-      <g class="hero-card" style="animation-delay:.3s"><rect x="146" y="22" width="56" height="104" rx="10" fill="#fff" stroke="#2B3A67" stroke-width="2.5"/><path d="M166 58 L186 70 L166 82 Z" fill="#2B3A67"/><text class="t16" x="174" y="114" text-anchor="middle">영상</text></g>
-      <g class="hero-card" style="animation-delay:.8s"><rect x="210" y="22" width="56" height="104" rx="10" fill="#fff" stroke="#2B3A67" stroke-width="2.5"/><rect x="227" y="40" width="22" height="40" rx="4" fill="#2E7D74"/><text class="t16" x="238" y="114" text-anchor="middle">쇼츠</text></g>
-      <g class="hero-card" style="animation-delay:1.3s"><rect x="274" y="22" width="56" height="104" rx="10" fill="#F4E4C1" stroke="#B5523B" stroke-width="2.5"/><path d="M288 46 h28 v34 h-28 z M302 46 v34" fill="none" stroke="#B5523B" stroke-width="2.5"/><text class="t16" x="302" y="114" text-anchor="middle">책</text></g>
+      <use href="#sy-phone" x="10" y="34" width="56" height="98"/>
+      <g class="hero-card"><rect x="4" y="2" width="70" height="30" rx="14" fill="#FCE77A"/><circle cx="25" cy="17" r="3" fill="#1F2A44"/><circle cx="39" cy="17" r="3" fill="#1F2A44"/><circle cx="53" cy="17" r="3" fill="#1F2A44"/></g>
+      <path d="M74 84 H94" stroke="#CDBFA6" stroke-width="4" stroke-linecap="round" stroke-dasharray="2 9"/>
+      <g class="hero-card" style="animation-delay:.4s"><rect x="100" y="30" width="58" height="104" rx="10" fill="#fff" stroke="#2B3A67" stroke-width="2.5"/><path d="M120 60 L140 72 L120 84 Z" fill="#2B3A67"/><text class="t16" x="129" y="122" text-anchor="middle">영상</text></g>
+      <g class="hero-card" style="animation-delay:.8s"><rect x="160" y="30" width="58" height="104" rx="10" fill="#fff" stroke="#2E7D74" stroke-width="2.5"/><use href="#sy-paper" x="176" y="48" width="26" height="33"/><text class="t16" x="189" y="122" text-anchor="middle" style="font-size:17px">학습지</text></g>
+      <g class="hero-card" style="animation-delay:1.2s"><rect x="220" y="30" width="58" height="104" rx="10" fill="#F4E4C1" stroke="#B5523B" stroke-width="2.5"/><path d="M234 52 h30 v30 h-30 z M249 52 v30" fill="none" stroke="#B5523B" stroke-width="2.5"/><text class="t16" x="249" y="122" text-anchor="middle">책</text></g>
+      <g class="hero-card" style="animation-delay:1.6s"><rect x="280" y="30" width="58" height="104" rx="10" fill="#fff" stroke="#2B3A67" stroke-width="2.5"/><path d="M292 56 h34 v24 h-34 z M292 56 l17 13 l17 -13" fill="none" stroke="#2B3A67" stroke-width="2.5" stroke-linejoin="round"/><text class="t16" x="309" y="122" text-anchor="middle">메일</text></g>
     </svg>
   </div>
   <style>.motion .hero-card{animation:pop .6s cubic-bezier(.3,1.5,.6,1) both;transform-box:fill-box;transform-origin:center}</style>
@@ -217,9 +298,13 @@ if(!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches))
 <!-- ① 무엇이 좋아지나 -->
 <section id="good">
   <span class="sec-num">1</span>
-  <h2>한 번 찍으면, 이만큼 나와요</h2>
-
-  <figure class="fig anim">
+  <h2>AI 에이전트가 이런 일을 해요</h2>
+  <p class="quiet" style="font-size:19px">카드를 누르면 자세히 나와요.</p>
+  <div class="jobs">
+    <details class="job" data-group="job" id="job-yt">
+      <summary><svg class="ji" viewBox="0 0 52 52" aria-hidden="true"><rect x="4" y="14" width="32" height="26" rx="5" fill="#E1E5F0" stroke="#2B3A67" stroke-width="3"/><path d="M36 22 L48 15 V39 L36 32 Z" fill="#2B3A67"/></svg><span class="jn">유튜브</span><span class="jq">"어제 찍은 거, 말 없는 데 자르고 자막 넣어 줘."</span><span class="more"></span></summary>
+      <div class="job-body"><p>기획과 대본, 편집과 자막, 쇼츠, 썸네일 두세 안, 댓글 답 초안까지 해요.</p>
+<figure class="fig anim">
     <svg class="stage" viewBox="0 0 340 300" role="img" aria-label="인터뷰를 찍으면 집 컴퓨터가 영상, 쇼츠, 자막, 썸네일, 책 원고를 만들고 휴대폰으로 알려 주는 그림">
       <!-- 1 찍기 -->
       <g data-show="1" data-mid>
@@ -283,6 +368,30 @@ if(!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches))
     </ol>
     <button class="replay" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.4-5.7M4 4v5h5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>다시 보기</button>
   </figure>
+</div>
+    </details>
+    <details class="job" data-group="job" id="job-book">
+      <summary><svg class="ji" viewBox="0 0 52 52" aria-hidden="true"><path d="M6 10 h18 a4 4 0 0 1 4 4 v30 a4 4 0 0 0 -4 -4 h-18z M46 10 h-18 v34 a4 4 0 0 1 4 -4 h14z" fill="#F4E4C1" stroke="#B5523B" stroke-width="3" stroke-linejoin="round"/></svg><span class="jn">인터뷰 책</span><span class="jq">"지금까지 인터뷰, 책으로 묶어 줘."</span><span class="more"></span></summary>
+      <div class="job-body"><p>인터뷰 서고에 모으고, 출판까지 준비해요.</p><a class="go" href="#book">책이 되는 과정 보기 ↓</a></div>
+    </details>
+    <details class="job" data-group="job" id="job-hanja">
+      <summary><svg class="ji" viewBox="0 0 52 52" aria-hidden="true"><rect x="4" y="4" width="44" height="44" rx="8" fill="#DDEFEC" stroke="#2E7D74" stroke-width="3"/><text x="26" y="37" text-anchor="middle" style="font-size:28px;font-weight:800;fill:#2E7D74">字</text></svg><span class="jn">낱말 속 한자 수업</span><span class="jq">"2학년용 학습지 한 장 만들어 줘."</span><span class="more"></span></summary>
+      <div class="job-body"><p>학습지와 수업 자료를 1~4학년 수준별로 만들어요. 한자 훈과 음, 예문이 맞는지 검사해요.</p></div>
+    </details>
+    <details class="job" data-group="job" id="job-group">
+      <summary><svg class="ji" viewBox="0 0 52 52" aria-hidden="true"><circle cx="14" cy="18" r="6" fill="#7F9CC4"/><circle cx="26" cy="14" r="7" fill="#E3A64A"/><circle cx="38" cy="18" r="6" fill="#7F9CC4"/><path d="M4 44 q0-16 10-16 q10 0 10 16z M28 44 q0-16 10-16 q10 0 10 16z" fill="#7F9CC4"/><path d="M14 46 q0-20 12-20 q12 0 12 20z" fill="#E3A64A"/></svg><span class="jn">학습공동체 운영</span><span class="jq">"이번 달 모임 안내문 써 줘."</span><span class="more"></span></summary>
+      <div class="job-body"><p>공지와 학부모 안내문, 한글(HWP) 문서까지 만들어요.</p></div>
+    </details>
+    <details class="job" data-group="job" id="job-mail">
+      <summary><svg class="ji" viewBox="0 0 52 52" aria-hidden="true"><rect x="4" y="11" width="44" height="30" rx="4" fill="#fff" stroke="#2B3A67" stroke-width="3"/><path d="M5 13 L26 29 L47 13" fill="none" stroke="#2B3A67" stroke-width="3" stroke-linejoin="round"/></svg><span class="jn">메일과 일정</span><span class="jq">"○○ 선생님께 인터뷰 부탁 메일 써 줘."</span><span class="more"></span></summary>
+      <div class="job-body"><p>섭외 메일 초안을 쓰고 일정을 정리해요.</p><span class="ask">보내기 전에 꼭 물어봐요.</span><span class="tag">메일 연결은 세팅하는 날 해요</span></div>
+    </details>
+    <details class="job" data-group="job" id="job-files">
+      <summary><svg class="ji" viewBox="0 0 52 52" aria-hidden="true"><rect x="5" y="8" width="42" height="18" rx="3" fill="#E1E5F0" stroke="#2B3A67" stroke-width="3"/><rect x="5" y="28" width="42" height="18" rx="3" fill="#E1E5F0" stroke="#2B3A67" stroke-width="3"/><path d="M20 17 h12 M20 37 h12" stroke="#2B3A67" stroke-width="3" stroke-linecap="round"/></svg><span class="jn">자료 정리</span><span class="jq">"작년 학습지 어디 있지?"</span><span class="more"></span></summary>
+      <div class="job-body"><p>파일을 제자리에 두고, 메모와 아이디어를 한곳에 모아요.</p></div>
+    </details>
+  </div>
+  <p class="say-end">영상은 그중 하나예요.</p>
 </section>
 
 <hr class="rule">
@@ -299,11 +408,11 @@ if(!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches))
     </div>
     <div class="device home">
       <svg viewBox="0 0 90 70" aria-hidden="true"><use href="#sy-home" x="5" y="0" width="80" height="70"/></svg>
-      <div><h3>집 컴퓨터<small>(맥미니)</small></h3><p>늘 켜 두고, 힘든 일을 해요.</p></div>
+      <div><h3>집 컴퓨터<small>(맥미니)</small></h3><p>늘 켜 두고 힘든 일을 해요. 편집, 학습지, 책, 자료 보관.</p></div>
     </div>
     <div class="device phone">
       <svg viewBox="0 0 90 70" aria-hidden="true"><use href="#sy-phone" x="26" y="0" width="38" height="68"/></svg>
-      <div><h3>휴대폰<small>(아이폰 2대)</small></h3><p>카메라예요. 말 걸기도 해요.</p></div>
+      <div><h3>휴대폰<small>(아이폰 2대)</small></h3><p>카메라이자, 어디서든 말 거는 곳이에요.</p></div>
     </div>
   </div>
 
@@ -361,6 +470,7 @@ if(!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches))
 
   <!-- B-2 게스트 인터뷰 -->
   <figure class="fig anim scn" id="sc-guest">
+    <p class="tag">영상 찍을 때</p>
     <svg class="stage" viewBox="0 0 340 340" role="img" aria-label="게스트 인터뷰: 노트북과 휴대폰 두 대를 들고 가고, 노트북이 두 사람 소리를 지켜보고, 집에 오면 집 컴퓨터가 이어서 만드는 그림">
       <g data-show="1" data-mid>
         <rect x="24" y="104" width="128" height="74" rx="14" fill="#A9805A"/>
@@ -478,7 +588,8 @@ if(!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches))
         <g class="k-fly" style="--fx:24px;animation-delay:1.4s;animation-duration:1.2s"><rect x="206" y="64" width="60" height="40" rx="4" fill="#E1E5F0"/></g>
         <rect class="k-out" x="110" y="64" width="24" height="40" fill="#5A6790" style="animation-duration:1.4s"/>
         <rect class="k-out" x="206" y="64" width="24" height="40" fill="#5A6790" style="animation-duration:1.4s"/>
-        <g class="k-pop" style="animation-delay:2s"><rect x="64" y="120" width="212" height="34" rx="8" fill="#fff"/><text class="t16" x="170" y="143" text-anchor="middle">자막도 붙여요</text></g>
+        <g class="k-pop" style="animation-delay:1.8s"><rect x="24" y="120" width="200" height="34" rx="8" fill="#fff"/><text class="t16" x="124" y="143" text-anchor="middle">자막도 붙여요</text></g>
+        <g class="k-pop" style="animation-delay:2.4s"><use href="#sy-paper" x="250" y="110" width="38" height="48"/><text class="t16 tw" x="269" y="180" text-anchor="middle">학습지</text></g>
       </g>
       <g data-show="3" data-mid>
         <g class="k-pop" style="animation-delay:.3s"><rect x="10" y="104" width="180" height="56" rx="16" fill="#fff" stroke="#B5523B" stroke-width="2.5"/><path d="M40 160 L48 180 L62 160" fill="#fff" stroke="#B5523B" stroke-width="2.5" stroke-linejoin="round"/><text class="t" x="100" y="139" text-anchor="middle">다 됐어요</text></g>
@@ -498,7 +609,7 @@ if(!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches))
     <p class="cap" aria-live="polite"></p>
     <ol class="steps">
       <li>자기 전에 부탁해 두면,</li>
-      <li>밤새 집 컴퓨터가 일해요.</li>
+      <li>밤새 집 컴퓨터가 일해요. 편집, 자막, 학습지까지.</li>
       <li>아침에 휴대폰으로 알려 줘요.</li>
       <li>보고 정하는 건 해나 님이에요.</li>
     </ol>
@@ -506,7 +617,8 @@ if(!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches))
   </figure>
 
   <!-- 소리 한 가지 -->
-  <h3 class="sub-h" style="font-size:26px">소리가 제일 중요해요</h3>
+  <p class="tag" style="margin-top:44px">영상 찍을 때</p>
+  <h3 style="font-size:26px;margin:6px 0 16px">소리가 제일 중요해요</h3>
   <figure class="fig anim" id="mic">
     <svg class="stage" viewBox="0 0 340 250" role="img" aria-label="무선 마이크를 턱에서 한 뼘 아래 가슴에 다는 그림">
       <g data-show="1-">
@@ -536,20 +648,92 @@ if(!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches))
 
 <hr class="rule">
 
+<!-- ③ 프로그램 -->
+<section id="apps">
+  <span class="sec-num">3</span>
+  <h2>이런 프로그램을 깔아 드려요</h2>
+  <p class="lead">해나 님이 직접 여는 건 몇 개뿐이에요.</p>
+  <div class="tabs" role="group" aria-label="프로그램 나눠 보기">
+    <button class="tab" type="button" data-pane="pane-me" aria-pressed="true">해나 님이<br>여는 것</button>
+    <button class="tab" type="button" data-pane="pane-bg" aria-pressed="false">에이전트가<br>뒤에서 쓰는 것</button>
+  </div>
+  <div class="pane" id="pane-me">
+    <div class="apps big">
+      <details class="app" data-group="app">
+        <summary><span class="ico ">C</span><span class="an">Claude</span><span class="ad">AI 에이전트와 말하는 곳</span><span class="aw">언제: 늘. 무엇이든 여기에 말해요</span><span class="chips"><span class="chip lap on">노트북</span><span class="chip home on">집</span><span class="chip ph on">휴대폰</span></span></summary>
+        <div class="app-body"><p>"이번 주 할 일 정리해 줘."처럼 말로 시켜요. 휴대폰 Claude 앱으로 말하면 집 컴퓨터가 일해요(세팅하는 날 확인해요).</p></div>
+      </details>
+      <details class="app" data-group="app">
+        <summary><span class="ico c-teal">소</span><span class="an">소리 지킴이</span><span class="ad">소리 신호등</span><span class="aw">언제: 밖에서 인터뷰 찍을 때</span><span class="chips"><span class="chip lap on">노트북</span><span class="chip home">집</span><span class="chip ph">휴대폰</span></span></summary>
+        <div class="app-body"><p>찍는 동안 두 사람 마이크 소리를 지켜보고, 문제가 생기면 바로 알려 줘요.</p></div>
+      </details>
+      <details class="app" data-group="app">
+        <summary><span class="ico c-brick">i</span><span class="an">iMovie · QuickTime</span><span class="ad">완성된 영상 보기</span><span class="aw">언제: 편집본 확인할 때</span><span class="chips"><span class="chip lap on">노트북</span><span class="chip home on">집</span><span class="chip ph">휴대폰</span></span></summary>
+        <div class="app-body"><p>에이전트가 만든 편집본을 처음부터 끝까지 한 번 볼 때 써요.</p></div>
+      </details>
+      <details class="app" data-group="app">
+        <summary><span class="ico c-gold">문</span><span class="an">IeumOffice · Pages · Keynote</span><span class="ad">한글 문서, 안내문, 발표 자료</span><span class="aw">언제: 학습지·안내문 고칠 때</span><span class="chips"><span class="chip lap">노트북</span><span class="chip home on">집</span><span class="chip ph">휴대폰</span></span></summary>
+        <div class="app-body"><p>학습지 글자 하나를 고치거나, 한글(HWP) 문서를 열 때 써요.</p></div>
+      </details>
+    </div>
+    <h3 class="group-h">가끔 쓰는 것</h3>
+    <div class="apps sm">
+      <details class="app small" data-group="app">
+        <summary><span class="ico ">P</span><span class="an">PhotoCraft · Figma</span><span class="ad">사진·썸네일 손보기</span><span class="aw">언제: 에이전트가 만든 걸 조금 고칠 때</span><span class="rare">직접 열 일은 드물어요</span><span class="chips"><span class="chip lap">노트북</span><span class="chip home on">집</span><span class="chip ph">휴대폰</span></span></summary>
+        <div class="app-body"><p>썸네일 글자 위치를 조금 옮기고 싶을 때 써요.</p></div>
+      </details>
+      <details class="app small" data-group="app">
+        <summary><span class="ico c-teal">E</span><span class="an">Epidemic Sound</span><span class="ad">음악 창고</span><span class="aw">언제: 배경음악. 보통 에이전트가 골라 둬요</span><span class="rare">직접 열 일은 드물어요</span><span class="chips"><span class="chip lap">노트북</span><span class="chip home on">집</span><span class="chip ph">휴대폰</span></span></summary>
+        <div class="app-body"><p>배경음악과 효과음, 채널 인트로 음악을 여기서 골라요.</p></div>
+      </details>
+      <details class="app small" data-group="app">
+        <summary><span class="ico c-brick">E</span><span class="an">ElevenLabs</span><span class="ad">목소리 다듬기</span><span class="aw">언제: 잡음 줄이기. 보통 에이전트가 해요</span><span class="rare">직접 열 일은 드물어요</span><span class="chips"><span class="chip lap">노트북</span><span class="chip home on">집</span><span class="chip ph">휴대폰</span></span></summary>
+        <div class="app-body"><p>목소리의 잡음과 방 울림을 줄여요. 영상 전체를 AI 목소리로 바꾸지는 않아요.</p></div>
+      </details>
+      <details class="app small" data-group="app">
+        <summary><span class="ico c-gold">가</span><span class="an">한글 글꼴</span><span class="ad">한글 글씨체 모음</span><span class="aw">언제: 썸네일·교재·책</span><span class="rare">직접 열 일은 드물어요</span><span class="chips"><span class="chip lap on">노트북</span><span class="chip home on">집</span><span class="chip ph">휴대폰</span></span></summary>
+        <div class="app-body"><p>무료로 써도 되는 한글 글씨체만 깔아요.</p></div>
+      </details>
+    </div>
+  </div>
+  <div class="pane" id="pane-bg" hidden>
+    <div class="apps">
+      <details class="app" data-group="app2">
+        <summary><span class="ico ">⚙</span><span class="an">에이전트가 뒤에서 쓰는 도구들</span><span class="ad">해나 님은 열 일이 없어요</span><span class="aw">언제: 편집·자막·책 만들 때 알아서</span><span class="chips"><span class="chip lap">노트북</span><span class="chip home on">집</span><span class="chip ph">휴대폰</span></span></summary>
+        <div class="app-body"><ul>
+          <li>ffmpeg: 영상 자르고 붙이기</li>
+          <li>auto-editor: 말 없는 곳 찾아 자르기</li>
+          <li>whisper: 받아 적기. 맥 안에서 해서 밖으로 안 나가요</li>
+          <li>Typst: 책 쪽 짜기</li>
+          <li>kordoc: 한글 문서 읽기</li>
+          <li>그 밖에 세팅하는 날 더하는 것</li>
+        </ul></div>
+      </details>
+      <details class="app" data-group="app2">
+        <summary><span class="ico c-brick">O</span><span class="an">인터뷰 서고 (Obsidian)</span><span class="ad">인터뷰와 메모를 모아 두는 곳</span><span class="aw">언제: 해나 님은 말로만 찾아요</span><span class="chips"><span class="chip lap">노트북</span><span class="chip home on">집</span><span class="chip ph">휴대폰</span></span></summary>
+        <div class="app-body"><p>"○○ 선생님 인터뷰 찾아 줘."라고만 하세요. 에이전트가 서고에서 찾아 드려요.</p></div>
+      </details>
+    </div>
+  </div>
+  <p class="say-end">처음엔 Claude 하나만 여시면 돼요.</p>
+</section>
+
+<hr class="rule">
+
 <!-- ③ 말만 하세요 -->
 <section id="say">
-  <span class="sec-num">3</span>
+  <span class="sec-num">4</span>
   <h2>해나 님은 이렇게 말만 하세요</h2>
   <div class="fig" id="chatfig" style="padding:12px">
     <div class="chat" aria-label="AI 에이전트와 나누는 말 예시">
       <p class="msg me"><span class="who">해나 님</span>어제 찍은 영상, 말 없는 데 자르고 자막 넣어 줘.</p>
       <p class="msg ai"><span class="who">AI 에이전트</span>네. 먼저 보여 드릴게요.</p>
+      <p class="msg me"><span class="who">해나 님</span>3학년 학습지, 이번 주 낱말로 만들어 줘.</p>
+      <p class="msg ai"><span class="who">AI 에이전트</span>만들었어요. 한자도 검사했어요.</p>
+      <p class="msg me"><span class="who">해나 님</span>○○ 선생님께 인터뷰 부탁 메일 써 줘.</p>
+      <p class="msg ai"><span class="who">AI 에이전트</span>초안이에요. 보내도 될까요?</p>
       <p class="msg me"><span class="who">해나 님</span>준비됐어?</p>
       <p class="msg ai"><span class="who">AI 에이전트</span>두 마이크 모두 괜찮아요.</p>
-      <p class="msg me"><span class="who">해나 님</span>소리 괜찮아?</p>
-      <p class="msg ai"><span class="who">AI 에이전트</span>게스트 쪽이 조금 작아요.</p>
-      <p class="msg me"><span class="who">해나 님</span>썸네일 세 가지 만들어 줘.</p>
-      <p class="msg ai"><span class="who">AI 에이전트</span>세 가지예요. 골라 주세요.</p>
     </div>
     <button class="replay" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.4-5.7M4 4v5h5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>다시 보기</button>
   </div>
@@ -558,23 +742,98 @@ if(!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches))
   <div class="note">
     <h3>해나 님이 봐 주실 것 두 가지</h3>
     <ul>
-      <li>자막 속 이름과 한자 낱말이 맞는지</li>
-      <li>완성본을 한 번 끝까지</li>
+      <li>이름과 한자가 맞는지</li>
+      <li>보내기·올리기 전 마지막 확인</li>
     </ul>
   </div>
 </section>
 
 <hr class="rule">
 
+<!-- ⑤ 책 -->
+<section id="book">
+  <span class="sec-num">5</span>
+  <h2>인터뷰가 쌓이면 책이 돼요</h2>
+  <p class="lead">처음부터 책이 나올 때까지, 이렇게 가요.</p>
+  <button class="replay" type="button" id="book-replay"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.4-5.7M4 4v5h5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>처음부터 다시 보기</button>
+  <div class="legend"><span class="lg-h">해나 님이 하는 일</span><span class="lg-a">AI 에이전트가 하는 일</span></div>
+  <div class="bk-progress" aria-hidden="true"><span id="bk-n">1</span> / 9</div>
+  <ol class="road">
+    <li class="stn" id="b1" data-n="1">
+      <h3><span class="no">1</span>허락 받기</h3>
+      <svg class="art" viewBox="0 0 260 110" role="img" aria-label="허락 글과 펜"><use href="#sy-guest" x="14" y="22" width="66" height="77"/><g class="p1"><use href="#sy-paper" x="100" y="10" width="72" height="90"/></g><g class="f1" style="--fx:40px;--fy:-30px"><path d="M182 92 L226 34 L238 43 L194 101 Z" fill="#2B3A67"/><path d="M182 92 L178 106 L194 101 Z" fill="#E3A64A"/></g></svg>
+      <p class="role r-h"><b>해나 님</b>찍을 때 허락 글을 같이 받아요.</p>
+      <p class="role r-a"><b>AI 에이전트</b>허락 글 양식을 만들어 둬요.</p>
+    </li>
+    <li class="stn" id="b2" data-n="2">
+      <h3><span class="no">2</span>인터뷰 서고에 쌓기</h3>
+      <svg class="art" viewBox="0 0 260 110" role="img" aria-label="게스트 카드가 서랍에 꽂히는 그림"><g class="f1" style="--fy:-50px"><rect x="90" y="18" width="26" height="40" rx="3" fill="#fff" stroke="#1F2A44" stroke-width="2.5"/></g><g class="f2" style="--fy:-50px"><rect x="122" y="18" width="26" height="40" rx="3" fill="#FDF1B8" stroke="#1F2A44" stroke-width="2.5"/></g><rect x="154" y="18" width="26" height="40" rx="3" fill="#fff" stroke="#1F2A44" stroke-width="2.5"/><rect x="66" y="46" width="138" height="58" rx="8" fill="#E1E5F0" stroke="#2B3A67" stroke-width="3"/><path d="M120 76 h30" stroke="#2B3A67" stroke-width="4" stroke-linecap="round"/></svg>
+      <p class="role r-h none"><b>해나 님</b>할 일 없어요.</p>
+      <p class="role r-a"><b>AI 에이전트</b>받아 적은 글을 게스트 카드로 정리해요. 날짜, 주제, 기억할 말, 허락했는지를 적어요.</p>
+    </li>
+    <li class="stn" id="b3" data-n="3">
+      <h3><span class="no">3</span>읽히는 글로 다듬기</h3>
+      <svg class="art" viewBox="0 0 260 110" role="img" aria-label="말이 반듯한 글로 바뀌고 영상 시각이 붙는 그림"><rect x="6" y="18" width="92" height="62" rx="16" fill="#FDF1B8" stroke="#1F2A44" stroke-width="2.5"/><path d="M18 40 q10-8 20 0 t20 0 t20 0 M18 58 q10-8 20 0 t20 0" fill="none" stroke="#1F2A44" stroke-width="2.5"/><path d="M106 50 H134 M126 42 l8 8 l-8 8" fill="none" stroke="#2E7D74" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/><g class="p1"><rect x="142" y="8" width="112" height="72" rx="6" fill="#fff" stroke="#1F2A44" stroke-width="2.5"/><path d="M154 26 H242 M154 42 H242 M154 58 H214" stroke="#1F2A44" stroke-width="2.5" stroke-linecap="round"/></g><g class="p2"><rect x="176" y="84" width="66" height="24" rx="12" fill="#2E7D74"/><text x="209" y="102" text-anchor="middle" style="font-size:18px;font-weight:800;fill:#fff">12:30</text></g></svg>
+      <p class="role r-h none"><b>해나 님</b>할 일 없어요.</p>
+      <p class="role r-a"><b>AI 에이전트</b>말버릇은 빼고 게스트 말투는 살려요. 문장마다 원래 영상 몇 분 몇 초인지 적어 둬요.</p>
+    </li>
+    <li class="stn" id="b4" data-n="4">
+      <h3><span class="no">4</span>게스트에게 확인받기</h3>
+      <svg class="art" viewBox="0 0 260 110" role="img" aria-label="허락한 카드는 통과하고 허락 안 한 카드는 멈추는 그림"><rect x="104" y="6" width="52" height="100" rx="4" fill="#F3ECDF" stroke="#8A7A66" stroke-width="3"/><circle cx="146" cy="58" r="3" fill="#8A7A66"/><g class="f1" style="--fx:-40px"><rect x="36" y="34" width="50" height="62" rx="5" fill="#fff" stroke="#1F2A44" stroke-width="2.5"/></g><g class="p2"><circle cx="78" cy="38" r="15" fill="#3B9B5A"/><path d="M71 38 l5 5 l9-10" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></g><g class="f2" style="--fx:40px"><rect x="174" y="34" width="50" height="62" rx="5" fill="#E2DED6" stroke="#9A948A" stroke-width="2.5"/></g><g class="p3"><circle cx="216" cy="38" r="15" fill="#9A948A"/><path d="M208 38 h16" stroke="#fff" stroke-width="4" stroke-linecap="round"/></g></svg>
+      <p class="role r-h"><b>해나 님</b>보내기 전에 "보내도 돼요"라고 해요.</p>
+      <p class="role r-a"><b>AI 에이전트</b>정리본을 보낼 준비를 해요. 허락 안 한 인터뷰는 책에 넣지 않아요.</p>
+    </li>
+    <li class="stn" id="b5" data-n="5">
+      <h3><span class="no">5</span>주제별로 엮기</h3>
+      <svg class="art" viewBox="0 0 260 110" role="img" aria-label="인터뷰 카드가 장 이름 아래로 모이고 영상 QR이 붙는 그림"><g class="p1"><rect x="6" y="6" width="76" height="34" rx="8" fill="#2B3A67"/><text x="44" y="29" text-anchor="middle" style="font-size:18px;font-weight:800;fill:#fff">국어</text></g><g class="p2"><rect x="92" y="6" width="76" height="34" rx="8" fill="#2B3A67"/><text x="130" y="29" text-anchor="middle" style="font-size:18px;font-weight:800;fill:#fff">습관</text></g><g class="p3"><rect x="178" y="6" width="76" height="34" rx="8" fill="#2B3A67"/><text x="216" y="29" text-anchor="middle" style="font-size:18px;font-weight:800;fill:#fff">부모</text></g><g fill="#fff" stroke="#1F2A44" stroke-width="2"><rect x="16" y="50" width="56" height="22" rx="3"/><rect x="16" y="78" width="56" height="22" rx="3"/><rect x="102" y="50" width="56" height="22" rx="3"/><rect x="102" y="78" width="56" height="22" rx="3"/><rect x="188" y="50" width="56" height="22" rx="3"/></g><g class="p3"><rect x="200" y="76" width="30" height="30" fill="#fff" stroke="#1F2A44" stroke-width="2"/><g fill="#1F2A44"><rect x="203" y="79" width="9" height="9"/><rect x="218" y="79" width="9" height="9"/><rect x="203" y="94" width="9" height="9"/><rect x="217" y="93" width="4" height="4"/><rect x="223" y="99" width="4" height="4"/></g></g></svg>
+      <p class="role r-h"><b>해나 님</b>장마다 앞에 들어갈 글을 써요. 말로 해도 돼요.</p>
+      <p class="role r-a"><b>AI 에이전트</b>장을 나누고, 장 끝에 "오늘 해 볼 것"과 원래 영상 QR을 붙여요.</p>
+    </li>
+    <li class="stn" id="b6" data-n="6">
+      <h3><span class="no">6</span>표지와 본문 만들기</h3>
+      <svg class="art" viewBox="0 0 260 110" role="img" aria-label="종이책과 전자책"><g class="p1"><rect x="48" y="10" width="76" height="96" rx="4" fill="#F4E4C1" stroke="#B5523B" stroke-width="3"/><rect x="48" y="10" width="12" height="96" fill="#B5523B"/><path d="M72 40 H112 M72 52 H104" stroke="#B5523B" stroke-width="3" stroke-linecap="round"/></g><g class="p2"><use href="#sy-phone" x="156" y="14" width="52" height="91"/><path d="M168 42 H196 M168 54 H196 M168 66 H188" stroke="#B5523B" stroke-width="2.5" stroke-linecap="round"/></g></svg>
+      <p class="role r-h"><b>해나 님</b>표지 두세 안 중에 골라요.</p>
+      <p class="role r-a"><b>AI 에이전트</b>인쇄용 파일과 전자책 파일을 만들어요.</p>
+    </li>
+    <li class="stn" id="b7" data-n="7">
+      <h3><span class="no">7</span>틀린 곳 검사</h3>
+      <svg class="art" viewBox="0 0 260 110" role="img" aria-label="돋보기로 쪽을 훑는 그림"><rect x="54" y="6" width="96" height="100" rx="4" fill="#fff" stroke="#1F2A44" stroke-width="2.5"/><path d="M68 26 H136 M68 42 H136 M68 58 H136 M68 74 H120" stroke="#1F2A44" stroke-width="2.5" stroke-linecap="round"/><g class="f1" style="--fx:-70px;--fy:-20px"><circle cx="150" cy="58" r="22" fill="rgba(221,239,236,.6)" stroke="#2B3A67" stroke-width="5"/><path d="M166 74 L186 94" stroke="#2B3A67" stroke-width="7" stroke-linecap="round"/></g><g class="p3"><circle cx="214" cy="30" r="18" fill="#3B9B5A"/><path d="M205 30 l6 6 l11-12" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g></svg>
+      <p class="role r-h"><b>해나 님</b>마지막 원고를 한 번 읽어요.</p>
+      <p class="role r-a"><b>AI 에이전트</b>실제로 한 말, 이름, 책 제목, 숫자를 원래 영상과 맞춰 봐요. 모든 쪽을 그림으로 열어 확인해요.</p>
+    </li>
+    <li class="stn" id="b8" data-n="8">
+      <h3><span class="no">8</span>출판</h3>
+      <svg class="art" viewBox="0 0 260 110" role="img" aria-label="길이 셋으로 갈라지는 그림"><path class="draw" d="M10 56 H96 C140 56 150 16 200 16 H226 M96 56 H226 M96 56 C140 56 150 96 200 96 H226" fill="none" stroke="#2E7D74" stroke-width="5" stroke-linecap="round"/><g class="p3"><circle cx="238" cy="16" r="11" fill="#E3A64A"/><circle cx="238" cy="56" r="11" fill="#B5523B"/><circle cx="238" cy="96" r="11" fill="#2B3A67"/></g><circle cx="12" cy="56" r="9" fill="#1F2A44"/></svg>
+      <p class="role r-h"><b>해나 님</b>어느 길로 갈지 정해요.</p>
+      <p class="role r-a"><b>AI 에이전트</b>고른 길에 필요한 서류와 파일을 준비해요.</p>
+      <div class="routes">
+        <div class="route"><b>먼저 작게</b><span>주문받은 만큼 찍는 종이책과 전자책으로 먼저 내 봐요.</span></div>
+        <div class="route"><b>직접 내기</b><span>1인 출판사로 신고하고 책 번호(ISBN)를 받아 내요.</span></div>
+        <div class="route"><b>출판사와 함께</b><span>원고를 출판사에 제안해요.</span></div>
+      </div>
+      <p class="routes-note">어느 길이 맞을지는 원고가 모였을 때 같이 정해요.</p>
+    </li>
+    <li class="stn" id="b9" data-n="9">
+      <h3><span class="no">9</span>책이 나오면</h3>
+      <svg class="art" viewBox="0 0 260 110" role="img" aria-label="책과 영상이 서로를 소개하는 그림"><g class="p1"><rect x="20" y="18" width="62" height="84" rx="4" fill="#F4E4C1" stroke="#B5523B" stroke-width="3"/><rect x="20" y="18" width="10" height="84" fill="#B5523B"/></g><g class="p2"><rect x="168" y="26" width="82" height="58" rx="8" fill="#fff" stroke="#2B3A67" stroke-width="3"/><path d="M200 42 L222 55 L200 68 Z" fill="#B5523B"/></g><g class="p3"><path d="M94 40 Q125 18 156 40 M150 32 l6 8 l-9 3" fill="none" stroke="#2E7D74" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M156 78 Q125 100 94 78 M100 86 l-6 -8 l9 -3" fill="none" stroke="#2E7D74" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></g></svg>
+      <p class="role r-h"><b>해나 님</b>영상에서 책을, 책에서 영상을 소개해요.</p>
+      <p class="role r-a"><b>AI 에이전트</b>소개 글과 쇼츠를 만들어요.</p>
+    </li>
+  </ol>
+  <p class="closing"><span>먼저 할 일은 둘이에요.</span><span>허락 글 양식 만들기,</span><span>이미 찍은 인터뷰로</span><span>한 장 만들어 보기.</span></p>
+</section>
+
+<hr class="rule">
+
 <!-- ④ 안심 -->
 <section id="safe">
-  <span class="sec-num">4</span>
-  <h2>이건 걱정 안 하셔도 돼요</h2>
+  <span class="sec-num">6</span>
+  <h2>이 컴퓨터는 이 약속을 지켜요</h2>
   <ul class="safe">
-    <li><svg viewBox="0 0 56 56" aria-hidden="true"><circle cx="22" cy="18" r="9" fill="#F1D3B6"/><path d="M6 50 q0-20 16-20 q16 0 16 20z" fill="#7F9CC4"/><rect x="32" y="32" width="20" height="16" rx="3" fill="#2B3A67"/><path d="M36 32 v-5 a6 6 0 0 1 12 0 v5" fill="none" stroke="#2B3A67" stroke-width="3"/></svg><span>아이 이름과 얼굴은 AI에게 보내지 않아요.</span></li>
-    <li><svg viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="24" fill="#FBE3D9"/><text x="28" y="40" text-anchor="middle" style="font-size:34px;font-weight:800;fill:#B5523B">?</text></svg><span>올리기 전에, 보내기 전에 꼭 물어봐요.</span></li>
-    <li><svg viewBox="0 0 56 56" aria-hidden="true"><path d="M12 16 H44 M22 16 V10 H34 V16" fill="none" stroke="#2B3A67" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 20 L18 50 H38 L41 20 Z" fill="#E1E5F0" stroke="#2B3A67" stroke-width="3" stroke-linejoin="round"/><path d="M24 27 V43 M32 27 V43" stroke="#2B3A67" stroke-width="2.5" stroke-linecap="round"/></svg><span>지운 건 휴지통에 남아요.</span></li>
     <li><svg viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="18" r="10" fill="#F1D3B6"/><path d="M10 52 q0-22 18-22 q18 0 18 22z" fill="#E3A64A"/></svg><span>해나 님 계정으로만 써요.</span></li>
+    <li><svg viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="24" fill="#FBE3D9"/><text x="28" y="40" text-anchor="middle" style="font-size:34px;font-weight:800;fill:#B5523B">?</text></svg><span>보내기, 올리기, 공개하기 전에 꼭 물어봐요. 메일도, 영상도, 안내문도요.</span></li>
+    <li><svg viewBox="0 0 56 56" aria-hidden="true"><circle cx="22" cy="18" r="9" fill="#F1D3B6"/><path d="M6 50 q0-20 16-20 q16 0 16 20z" fill="#7F9CC4"/><rect x="32" y="32" width="20" height="16" rx="3" fill="#2B3A67"/><path d="M36 32 v-5 a6 6 0 0 1 12 0 v5" fill="none" stroke="#2B3A67" stroke-width="3"/></svg><span>학생과 아이의 이름·얼굴은 AI에게 보내지 않아요.</span></li>
+    <li><svg viewBox="0 0 56 56" aria-hidden="true"><path d="M12 16 H44 M22 16 V10 H34 V16" fill="none" stroke="#2B3A67" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 20 L18 50 H38 L41 20 Z" fill="#E1E5F0" stroke="#2B3A67" stroke-width="3" stroke-linejoin="round"/><path d="M24 27 V43 M32 27 V43" stroke="#2B3A67" stroke-width="2.5" stroke-linecap="round"/></svg><span>지운 건 휴지통에 남아요. 바로 사라지지 않아요.</span></li>
     <li><svg viewBox="0 0 56 56" aria-hidden="true"><path d="M6 12 h20 v34 h-20z M30 12 h20 v34 h-20z" fill="#F4E4C1" stroke="#B5523B" stroke-width="2.5" stroke-linejoin="round"/><circle cx="42" cy="42" r="11" fill="#3B9B5A"/><path d="M37 42 l4 4 l7-8" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><span>책에는 게스트가 허락한 이야기만 들어가요.</span></li>
   </ul>
   <p class="small-warn">채팅에 비밀번호나 카드 번호는 쓰지 마세요.</p>
@@ -584,7 +843,7 @@ if(!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches))
 
 <!-- ⑤ 다음 -->
 <section id="next">
-  <span class="sec-num">5</span>
+  <span class="sec-num">7</span>
   <h2>다음에 할 일</h2>
   <svg class="cal" viewBox="0 0 180 196" aria-hidden="true">
     <rect x="6" y="18" width="168" height="136" rx="14" fill="#fff" stroke="#2B3A67" stroke-width="3"/>
@@ -594,13 +853,13 @@ if(!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches))
     <circle cx="97" cy="98" r="17" fill="none" stroke="#B5523B" stroke-width="4"/>
     <text x="90" y="188" text-anchor="middle" style="font-size:19px;font-weight:800;fill:#B5523B">세팅하는 날</text>
   </svg>
-  <p class="lead" style="text-align:center">세팅하는 날, 옆에서 같이 해요.<br>실제 영상 하나로<br>처음부터 끝까지 해 봐요.</p>
+  <p class="lead" style="text-align:center">세팅하는 날, 옆에서 같이 해요.<br>유튜브 영상 하나,<br>학습지 한 장으로<br>처음부터 끝까지 해 봐요.</p>
 
   <h3 style="margin-top:34px">그 전에 정할 것 세 가지</h3>
   <ol class="todo">
     <li><span class="n">1</span><div><b>어떤 집 컴퓨터를 살지</b><span>같이 골라요.</span></div></li>
     <li><span class="n">2</span><div><b>내 계정 만들기</b><span>그날 같이 해도 돼요.</span></div></li>
-    <li><span class="n">3</span><div><b>게스트에게 받을 허락 글</b><span>양식은 만들어 드려요.</span></div></li>
+    <li><span class="n">3</span><div><b>게스트에게 받을 허락 글</b><span>양식은 만들어 드려요. <a href="#b1" style="color:var(--teal);font-weight:800">책 과정 1번 보기</a></span></div></li>
   </ol>
 
   <p class="closing"><span>모르는 건 그날 다 해 드려요.</span><span>궁금하면 카톡으로 물어봐 주세요.</span></p>
@@ -608,7 +867,7 @@ if(!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches))
 </section>
 
 </main>
-<footer>교육나침반 AI 에이전트 안내</footer>
+<footer>해나 님의 AI 에이전트 컴퓨터</footer>
 
 <script>
 (function(){
@@ -717,6 +976,51 @@ if(!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches))
       });
     });
   });
+
+  /* 펼치는 카드: 한 번에 하나 */
+  [].forEach.call(document.querySelectorAll('details[data-group]'), function(d){
+    d.addEventListener('toggle', function(){
+      if(!d.open) { var f0 = d.querySelector('.anim'); if(f0 && f0._p) clearTimeout(f0._p.timer); return; }
+      var g = d.getAttribute('data-group');
+      [].forEach.call(document.querySelectorAll('details[data-group="' + g + '"]'), function(o){ if(o !== d) o.open = false; });
+      var f = d.querySelector('.anim');
+      if(f && f._p){ if(motion) f._p.play(); else f._p.end(); }
+    });
+  });
+
+  /* 프로그램 나눠 보기 */
+  var tabs = document.querySelectorAll('.tab');
+  [].forEach.call(tabs, function(t){
+    t.addEventListener('click', function(){
+      [].forEach.call(tabs, function(o){
+        var on = o === t;
+        o.setAttribute('aria-pressed', on ? 'true' : 'false');
+        document.getElementById(o.getAttribute('data-pane')).hidden = !on;
+      });
+    });
+  });
+
+  /* 책이 되는 길 */
+  var stns = document.querySelectorAll('.stn');
+  var bkN = document.getElementById('bk-n');
+  if(motion && 'IntersectionObserver' in window){
+    var sio = new IntersectionObserver(function(es){
+      es.forEach(function(e){
+        if(e.isIntersecting){ e.target.classList.add('on'); bkN.textContent = e.target.getAttribute('data-n'); }
+      });
+    }, {threshold:0.5});
+    [].forEach.call(stns, function(el){ sio.observe(el); });
+    document.getElementById('book-replay').addEventListener('click', function(){
+      [].forEach.call(stns, function(el){ el.classList.remove('on'); sio.unobserve(el); });
+      bkN.textContent = '1';
+      document.getElementById('b1').scrollIntoView({behavior:'smooth', block:'center'});
+      setTimeout(function(){ [].forEach.call(stns, function(el){ sio.observe(el); }); }, 700);
+    });
+  } else {
+    [].forEach.call(stns, function(el){ el.classList.add('on'); });
+    var br = document.getElementById('book-replay'); if(br) br.style.display = 'none';
+    var bp = document.querySelector('.bk-progress'); if(bp) bp.style.display = 'none';
+  }
 
   /* 아래로 안내 숨기기 */
   var down = document.getElementById('down');
